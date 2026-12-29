@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ca3014.github.io/sitemap.xml
