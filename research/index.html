@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research · Chen Ai</title>
+  <meta name="description" content="Chen Ai’s work on nonlinear filtering, particle methods, mathematical finance and high-dimensional statistics.">
+  <link rel="canonical" href="https://ca3014.github.io/research/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Research · Chen Ai">
+  <meta property="og:description" content="Chen Ai’s work on nonlinear filtering, particle methods, mathematical finance and high-dimensional statistics.">
+  <meta property="og:url" content="https://ca3014.github.io/research/">
+  <meta property="og:image" content="https://ca3014.github.io/assets/chen-ai.jpg">
+  <meta property="og:image:alt" content="Chen Ai">
+  <link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap masthead">
+      <a class="brand" href="../"><img src="../assets/mark.svg" alt="" width="40" height="40">Chen Ai</a>
+      <nav aria-label="Main">
+        <a href="../">Home</a>
+        <a href="../research/" aria-current="page">Research</a>
+        <a href="../teaching/">Teaching</a>
+        <a href="../notes/">Notes</a>
+        <a class="github" href="https://github.com/ca3014">GitHub <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6M6.5 6H18v11.5"/></svg></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap" tabindex="-1">
+    <article class="academic">
+      <h1>Research</h1>
+      <p class="intro">I work on nonlinear filtering and its applications in mathematical finance. My doctoral advisor at Carnegie Mellon is <a href="https://sites.google.com/view/sergey-nadtochiy">Sergey A. Nadtochiy</a>.</p>
+
+      <section aria-labelledby="filtering">
+        <h2 id="filtering">Particle methods for nonlinear filtering</h2>
+        <p class="byline">Ongoing work</p>
+        <p>How much can we learn about a hidden process from a stream of noisy observations? For example, a trader can observe an asset’s price, but its instantaneous volatility must be inferred.</p>
+        <p>A particle filter approximates the conditional distribution of the hidden state using a collection of simulated states. I study how approximation errors accumulate over time and how the stability of the filter affects those errors.</p>
+        <p>One question is how the number of particles needed for a given level of accuracy changes as the observation period grows.</p>
+      </section>
+
+      <section aria-labelledby="sparse">
+        <h2 id="sparse">High-dimensional statistics</h2>
+        <p>When the number of candidate variables exceeds the number of observations, how can we identify a useful subset? My earlier work examined this question through recursive feature elimination and the square-root elastic net. In joint work with Shaoping Shi, we developed a proximal gradient method to fit the latter model.</p>
+      </section>
+
+      <section aria-labelledby="publications">
+        <h2 id="publications">Selected publications</h2>
+        <ul class="papers">
+          <li>
+            <h3><a href="https://doi.org/10.54097/hset.v49i.8597">The Square-root Elastic Net With a New Calculating Method&nbsp;<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6M6.5 6H18v11.5"/></svg></a></h3>
+            <p>Chen Ai and Shaoping Shi</p>
+            <p><cite>Highlights in Science, Engineering and Technology</cite> 49 (2023), 470–478.</p>
+          </li>
+          <li>
+            <h3><a href="https://doi.org/10.1007/s40995-022-01292-8">A Method for Cancer Genomics Feature Selection Based on LASSO-RFE&nbsp;<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6M6.5 6H18v11.5"/></svg></a></h3>
+            <p>Chen Ai</p>
+            <p><cite>Iranian Journal of Science and Technology, Transactions A: Science</cite> 46 (2022), 731–738.</p>
+          </li>
+        </ul>
+      </section>
+    </article>
+  </main>
+  <footer class="wrap">
+    <span>© Chen Ai</span>
+    <a href="#top">Back to top <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21V4m-7 7 7-7 7 7"/></svg></a>
+  </footer>
+</body>
+</html>
